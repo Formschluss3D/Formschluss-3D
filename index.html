@@ -58,6 +58,11 @@
 .fs .mu h3{font-size:22px;margin-bottom:6px;align-self:end}
 .fs .mu p{color:var(--mu);font-size:16px;align-self:start}
 .fs .mu img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;margin:0;grid-row:1/3;border:1px solid var(--ln)}
+.fs .gal{columns:3;column-gap:16px}
+.fs .gal div{break-inside:avoid;margin:0 0 16px;border:1px solid var(--ln);background:var(--sf)}
+.fs .gal img,.fs .gal video{display:block;width:100%;height:auto;background:var(--hb)}
+.fs .gal h3{font-size:21px;margin:16px 16px 6px;overflow-wrap:break-word;hyphens:manual}
+.fs .gal p{color:var(--mu);font-size:16px;margin:0 16px 18px}
 .fs details{border-bottom:1px solid var(--ln);padding:14px 0}
 .fs details:first-of-type{border-top:1px solid var(--ln)}
 .fs summary{cursor:pointer;font-weight:700;font-size:18px}
@@ -68,7 +73,8 @@
 .fs .box p{margin-bottom:4px}
 .fs .imp{background:#fff;font-size:15px;color:var(--mu)}
 @media(max-width:800px){.fs .g2,.fs .ct{grid-template-columns:1fr}.fs .mu div{grid-template-columns:1fr}.fs .mu img{grid-row:auto;margin-bottom:14px}.fs .g2 article:nth-child(odd){border-right:0}.fs ol{grid-template-columns:1fr 1fr}.fs section{padding:48px 0}}
-@media(max-width:480px){.fs ol{grid-template-columns:1fr}}
+@media(max-width:800px){.fs .gal{columns:2;column-gap:12px}.fs .gal div{margin-bottom:12px}}
+@media(max-width:480px){.fs .gal h3{font-size:17px;margin:12px 12px 4px}.fs .gal p{font-size:14px;line-height:1.45;margin:0 12px 14px}.fs ol{grid-template-columns:1fr}}
 </style>
 <div class="fs">
 <div class="hero"><div class="w">
@@ -118,8 +124,20 @@
 <section class="alt" id="fs-muster"><div class="w">
  <div class="eb">Muster</div><h2>Teile zum Anfassen.</h2>
  <p class="lead">Bei einem Termin bringe ich Musterteile mit, damit du Gewicht, Oberfläche und Steifigkeit selbst beurteilen kannst.</p>
- <div class="mu">
-  <div><img src="Bilder/planetengetriebe.jpg" alt="Mehrfarbig gedrucktes Planetengetriebe mit beweglichen Zahnrädern und der Aufschrift Formschluss 3D, Präzision Schicht für Schicht, in Schwarz, Rot und Weiß" width="800" height="800" loading="lazy"><h3>Planetengetriebe</h3><p>Eigenes Design mit beweglichen Zahnrädern, mehrfarbig gedruckt und mit Name personalisierbar. Zeigt, wie genau sich bewegliche Teile drucken lassen.</p></div>
+ <div class="gal">
+  <div><img src="Bilder/planetengetriebe.jpg" alt="Mehrfarbig gedrucktes Planetengetriebe mit beweglichen Zahnrädern und der Aufschrift Formschluss 3D, Präzision Schicht für Schicht, in Schwarz, Rot und Weiß" width="800" height="800" loading="lazy"><h3>Planeten&shy;getriebe</h3><p>Eigenes Design mit beweglichen Zahnrädern, mehrfarbig gedruckt und mit Name personalisierbar. Zeigt, wie genau sich bewegliche Teile drucken lassen.</p></div>
+  <div><img src="Bilder/bossel-nummer.jpg" alt="Rote Boßel-Nummer 1 mit integriertem Flaschenöffner, in der Hand gehalten" width="1000" height="1000" loading="lazy"><h3>Boßel-Nummer mit Flaschenöffner</h3><p>Startnummer für die Boßeltour mit eingebautem Öffner und Öse für den Karabiner.</p></div>
+  <div><img src="Bilder/weihnachtsstern.jpg" alt="Schwarzer gedruckter Stern mit leuchtender Lichterkette auf Holz" width="1000" height="1000" loading="lazy"><h3>Beleuchteter Stern</h3><p>Aus mehreren Teilen zusammengesteckt und mit einer Lichterkette umwickelt.</p></div>
+  <div><img src="Bilder/dart-untersetzer.jpg" alt="Sechs Untersetzer im Dartscheiben-Design mit Namen und passender Halter" width="933" height="1000" loading="lazy"><h3>Dart-Untersetzer</h3><p>Mit Mannschaft und Namen, für jeden Spieler ein eigener.</p></div>
+  <div><img src="Bilder/dart-untersetzer-halter.jpg" alt="Stapel Dart-Untersetzer im schwarzen Halter mit rot-grünem Rand" width="1000" height="1000" loading="lazy"><h3>Untersetzer im Halter</h3><p>Der Halter nimmt den ganzen Satz auf, der Rand ist in Rot und Grün gedruckt.</p></div>
+  <div><img src="Bilder/untersetzer-stippergruppe.jpg" alt="Schwarzer Untersetzer mit weißem Fisch-Logo der Stippergruppe Haren im Halter" width="1000" height="969" loading="lazy"><h3>Untersetzer mit Vereinslogo</h3><p>Feine Linien und Schuppen, gedruckt für die Stippergruppe Haren.</p></div>
+  <div><img src="Bilder/poker-pokal.jpg" alt="Pokal mit Pokerkarten und Weihnachtsmütze, Aufschrift X-Mas Pokerturnier 1. Platz 2026" width="1000" height="899" loading="lazy"><h3>Pokal nach Wunsch</h3><p>Motiv, Farben und Beschriftung passend zum Turnier.</p></div>
+  <div><video src="Bilder/nussknacker-video.mp4" poster="Bilder/nussknacker-video.jpg" width="640" height="800" controls muted loop playsinline preload="none" aria-label="Video: Das Gewinde des gedruckten Nussknackers wird von Hand gedreht"></video><h3>Nussknacker in Bewegung</h3><p>Das Gewinde ist mitgedruckt und lässt sich von Hand drehen.</p></div>
+  <div><img src="Bilder/nussknacker-haren.jpg" alt="Brauner Nussknacker mit der Aufschrift Haren Ems und blauem Wellenrand" width="915" height="700" loading="lazy"><h3>Nussknacker Haren (Ems)</h3><p>Mit gedruckter Schraube, Drehrad und Haren-Schriftzug.</p></div>
+  <div><img src="Bilder/tuerecke-weihnachten.jpg" alt="Mehrfarbige Weihnachtsdeko mit Haren-Motiv, Schiff, Tannenbaum und Rentieren" width="1000" height="842" loading="lazy"><h3>Türrahmen-Deko</h3><p>Weihnachtliches Haren-Motiv, mehrfarbig gedruckt für den VdK Haren.</p></div>
+  <div><img src="Bilder/weihnachtskugeln-namen.jpg" alt="Flache Weihnachtskugeln mit verschiedenen Vornamen auf der Druckplatte" width="1000" height="906" loading="lazy"><h3>Weihnachts&shy;kugeln mit Namen</h3><p>Jede Kugel ein Einzelstück, als Anhänger für Baum oder Geschenk.</p></div>
+  <div><img src="Bilder/anhaenger-glueck.jpg" alt="Weißer Anhänger mit grüner Schrift Viel Glück Elisabeth neben einer Visitenkarte von Formschluss 3D" width="1000" height="639" loading="lazy"><h3>Anhänger mit Namen</h3><p>Kleiner Glücksbringer mit persönlichem Text.</p></div>
+  <div><img src="Bilder/lesezeichen-haren.jpg" alt="Braunes filigranes Lesezeichen mit der Aufschrift Haren (Ems)" width="683" height="1000" loading="lazy"><h3>Lesezeichen Haren (Ems)</h3><p>Flach und filigran, mit zweifarbigem Schriftzug.</p></div>
  </div>
  </div></section>
 
